@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap');
+@import "tailwindcss";
+
+*{
+    font-family: 'Outfit';
+}
+
+.prata-regular {
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+@theme {
+
+    --color-primary: var(--primary);
+    --color-background: var(--background);
+}
+
+@layer base {
+    :root {
+        --primary: #F38181;
+        --secondary: #95E1D3;
+        --background: #EAFFD0;
+        --accent: #FCE38A;
+    }
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+a.active hr {
+    display: block;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+@media (max-width:640px) {
+    a.active {
+        background-color: black;
+        color: white;
+    }
+}
